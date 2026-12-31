@@ -1,0 +1,6 @@
+Pixel RU v5 is a modified static instance of Pixelify Sans Medium (weight 500).
+Copyright 2021 The Pixelify Sans Project Authors (https://github.com/eifetx/Pixelify-Sans)
+Source: https://github.com/google/fonts/tree/main/ofl/pixelifysans
+Released under the SIL Open Font License 1.1 (OFL-Pixelify.txt).
+Changes by trubacevvladislav-boop: renamed family, mapped Cyrillic О and П,
+redrew selected Russian and Latin glyphs for small screens.
